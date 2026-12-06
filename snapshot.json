@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-05T18:00:03.596Z",
+  "exportedAt": "2026-12-06T12:00:02.753Z",
   "finance": {
     "asOf": {
       "year": 2026,
@@ -15,7 +15,7 @@
         "liquid": 21778,
         "covered": 4.8,
         "target": 11,
-        "targetAmount": 49400,
+        "targetAmount": 49418,
         "ok": false
       }
     },
