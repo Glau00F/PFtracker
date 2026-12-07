@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T09:00:03.481Z",
+  "exportedAt": "2026-12-07T12:00:03.319Z",
   "finance": {
     "asOf": {
       "year": 2026,
@@ -218,10 +218,10 @@
   },
   "portfolio": {
     "summary": {
-      "totalValue": 146503,
+      "totalValue": 146878,
       "totalCost": 105137,
-      "totalGain": 41366,
-      "totalGainPct": 39.3
+      "totalGain": 41741,
+      "totalGainPct": 39.7
     },
     "positions": [
       {
@@ -229,11 +229,11 @@
         "ticker": "ALV.DE",
         "brokers": "Equate+, Degiro, Lightyear",
         "shares": 50.774,
-        "price": 467.7,
-        "value": 23747,
+        "price": 471.8,
+        "value": 23955,
         "cost": 9176,
-        "gain": 14571,
-        "gainPct": 158.8,
+        "gain": 14779,
+        "gainPct": 161.1,
         "yieldPct": 0
       },
       {
@@ -241,11 +241,11 @@
         "ticker": "WKL.AS",
         "brokers": "Lightyear",
         "shares": 94,
-        "price": 92.92,
-        "value": 8734,
+        "price": 92.54,
+        "value": 8699,
         "cost": 5506,
-        "gain": 3229,
-        "gainPct": 58.6,
+        "gain": 3193,
+        "gainPct": 58,
         "yieldPct": 3.8
       },
       {
@@ -253,11 +253,11 @@
         "ticker": "EPR",
         "brokers": "Degiro",
         "shares": 130,
-        "price": 56.6,
-        "value": 7359,
+        "price": 56.51,
+        "value": 7347,
         "cost": 6160,
-        "gain": 1198,
-        "gainPct": 19.5,
+        "gain": 1187,
+        "gainPct": 19.3,
         "yieldPct": 0
       },
       {
@@ -265,11 +265,11 @@
         "ticker": "VLK.AS",
         "brokers": "Lightyear",
         "shares": 104,
-        "price": 61.55,
-        "value": 6401,
+        "price": 62.05,
+        "value": 6453,
         "cost": 6466,
-        "gain": -65,
-        "gainPct": -1,
+        "gain": -13,
+        "gainPct": -0.2,
         "yieldPct": 0
       },
       {
@@ -277,11 +277,11 @@
         "ticker": "MCD",
         "brokers": "Degiro",
         "shares": 20,
-        "price": 262.24,
-        "value": 5245,
+        "price": 261.81,
+        "value": 5236,
         "cost": 5400,
-        "gain": -155,
-        "gainPct": -2.9,
+        "gain": -164,
+        "gainPct": -3,
         "yieldPct": 0
       },
       {
@@ -289,11 +289,11 @@
         "ticker": "KEY",
         "brokers": "Degiro",
         "shares": 280,
-        "price": 17.71,
-        "value": 4958,
+        "price": 17.68,
+        "value": 4950,
         "cost": 3434,
-        "gain": 1524,
-        "gainPct": 44.4,
+        "gain": 1516,
+        "gainPct": 44.2,
         "yieldPct": 0
       },
       {
@@ -301,11 +301,11 @@
         "ticker": "JNJ",
         "brokers": "Degiro",
         "shares": 20,
-        "price": 247.18,
-        "value": 4944,
+        "price": 246.77,
+        "value": 4935,
         "cost": 2944,
-        "gain": 2000,
-        "gainPct": 67.9,
+        "gain": 1992,
+        "gainPct": 67.6,
         "yieldPct": 0
       },
       {
@@ -313,11 +313,11 @@
         "ticker": "AV.L",
         "brokers": "Degiro",
         "shares": 500,
-        "price": 9.06,
-        "value": 4531,
+        "price": 9.12,
+        "value": 4560,
         "cost": 2440,
-        "gain": 2091,
-        "gainPct": 85.7,
+        "gain": 2121,
+        "gainPct": 86.9,
         "yieldPct": 0
       },
       {
@@ -325,11 +325,11 @@
         "ticker": "C",
         "brokers": "Degiro",
         "shares": 40,
-        "price": 107.41,
-        "value": 4297,
+        "price": 107.24,
+        "value": 4290,
         "cost": 2007,
-        "gain": 2289,
-        "gainPct": 114.1,
+        "gain": 2282,
+        "gainPct": 113.7,
         "yieldPct": 0
       },
       {
@@ -337,11 +337,11 @@
         "ticker": "NN.AS",
         "brokers": "Lightyear",
         "shares": 50,
-        "price": 80.78,
-        "value": 4039,
+        "price": 81.36,
+        "value": 4068,
         "cost": 4053,
-        "gain": -14,
-        "gainPct": -0.3,
+        "gain": 15,
+        "gainPct": 0.4,
         "yieldPct": 0
       },
       {
@@ -349,11 +349,11 @@
         "ticker": "VIS.MC",
         "brokers": "Broker ING",
         "shares": 68,
-        "price": 54.1,
-        "value": 3679,
+        "price": 54.4,
+        "value": 3699,
         "cost": 3911,
-        "gain": -232,
-        "gainPct": -5.9,
+        "gain": -212,
+        "gainPct": -5.4,
         "yieldPct": 0
       },
       {
@@ -361,11 +361,11 @@
         "ticker": "O",
         "brokers": "XTB",
         "shares": 63,
-        "price": 55.51,
-        "value": 3497,
+        "price": 55.42,
+        "value": 3491,
         "cost": 3222,
-        "gain": 275,
-        "gainPct": 8.5,
+        "gain": 270,
+        "gainPct": 8.4,
         "yieldPct": 0
       },
       {
@@ -374,10 +374,10 @@
         "brokers": "Degiro",
         "shares": 3000,
         "price": 1.14,
-        "value": 3416,
+        "value": 3407,
         "cost": 1491,
-        "gain": 1925,
-        "gainPct": 129.2,
+        "gain": 1916,
+        "gainPct": 128.5,
         "yieldPct": 0
       },
       {
@@ -385,11 +385,11 @@
         "ticker": "MAIN",
         "brokers": "XTB",
         "shares": 59,
-        "price": 53.88,
-        "value": 3179,
+        "price": 53.79,
+        "value": 3174,
         "cost": 2988,
-        "gain": 191,
-        "gainPct": 6.4,
+        "gain": 186,
+        "gainPct": 6.2,
         "yieldPct": 0
       },
       {
@@ -397,11 +397,11 @@
         "ticker": "HSY",
         "brokers": "Degiro",
         "shares": 19,
-        "price": 164.51,
-        "value": 3126,
+        "price": 164.24,
+        "value": 3121,
         "cost": 3324,
-        "gain": -198,
-        "gainPct": -6,
+        "gain": -203,
+        "gainPct": -6.1,
         "yieldPct": 0
       },
       {
@@ -409,11 +409,11 @@
         "ticker": "ABN.AS",
         "brokers": "Lightyear",
         "shares": 78,
-        "price": 38.65,
-        "value": 3015,
+        "price": 39.01,
+        "value": 3043,
         "cost": 2302,
-        "gain": 713,
-        "gainPct": 31,
+        "gain": 741,
+        "gainPct": 32.2,
         "yieldPct": 0
       },
       {
@@ -421,11 +421,11 @@
         "ticker": "XOM",
         "brokers": "Degiro",
         "shares": 20,
-        "price": 149.53,
-        "value": 2991,
+        "price": 149.28,
+        "value": 2986,
         "cost": 895,
-        "gain": 2095,
-        "gainPct": 234,
+        "gain": 2090,
+        "gainPct": 233.4,
         "yieldPct": 0
       },
       {
@@ -433,11 +433,11 @@
         "ticker": "GSK.L",
         "brokers": "Degiro",
         "shares": 124,
-        "price": 23.88,
-        "value": 2961,
+        "price": 23.9,
+        "value": 2963,
         "cost": 2073,
-        "gain": 887,
-        "gainPct": 42.8,
+        "gain": 890,
+        "gainPct": 42.9,
         "yieldPct": 0
       },
       {
@@ -445,11 +445,11 @@
         "ticker": "INGA.AS",
         "brokers": "XTB",
         "shares": 103,
-        "price": 27.41,
-        "value": 2823,
+        "price": 27.68,
+        "value": 2851,
         "cost": 2177,
-        "gain": 646,
-        "gainPct": 29.7,
+        "gain": 674,
+        "gainPct": 30.9,
         "yieldPct": 0
       },
       {
@@ -457,11 +457,11 @@
         "ticker": "SAB.MC",
         "brokers": "Broker ING",
         "shares": 800,
-        "price": 3.5,
-        "value": 2800,
+        "price": 3.52,
+        "value": 2816,
         "cost": 2554,
-        "gain": 246,
-        "gainPct": 9.6,
+        "gain": 262,
+        "gainPct": 10.3,
         "yieldPct": 0
       },
       {
@@ -469,11 +469,11 @@
         "ticker": "AD.AS",
         "brokers": "XTB",
         "shares": 74,
-        "price": 36.05,
-        "value": 2668,
+        "price": 36.14,
+        "value": 2674,
         "cost": 2490,
-        "gain": 178,
-        "gainPct": 7.1,
+        "gain": 184,
+        "gainPct": 7.4,
         "yieldPct": 0
       },
       {
@@ -481,11 +481,11 @@
         "ticker": "KO",
         "brokers": "Degiro",
         "shares": 30,
-        "price": 88.19,
-        "value": 2646,
+        "price": 88.04,
+        "value": 2641,
         "cost": 1633,
-        "gain": 1012,
-        "gainPct": 62,
+        "gain": 1008,
+        "gainPct": 61.7,
         "yieldPct": 0
       },
       {
@@ -494,10 +494,10 @@
         "brokers": "Degiro",
         "shares": 170,
         "price": 15.37,
-        "value": 2612,
+        "value": 2613,
         "cost": 1937,
-        "gain": 675,
-        "gainPct": 34.8,
+        "gain": 676,
+        "gainPct": 34.9,
         "yieldPct": 0
       },
       {
@@ -505,11 +505,11 @@
         "ticker": "VID.MC",
         "brokers": "Broker ING",
         "shares": 27,
-        "price": 96.1,
-        "value": 2595,
+        "price": 96.6,
+        "value": 2608,
         "cost": 2442,
-        "gain": 153,
-        "gainPct": 6.3,
+        "gain": 167,
+        "gainPct": 6.8,
         "yieldPct": 0
       },
       {
@@ -517,11 +517,11 @@
         "ticker": "MRL.MC",
         "brokers": "Broker ING",
         "shares": 220,
-        "price": 11.63,
-        "value": 2559,
+        "price": 11.68,
+        "value": 2570,
         "cost": 2415,
-        "gain": 143,
-        "gainPct": 5.9,
+        "gain": 154,
+        "gainPct": 6.4,
         "yieldPct": 0
       },
       {
@@ -529,11 +529,11 @@
         "ticker": "BA.L",
         "brokers": "Degiro",
         "shares": 100,
-        "price": 24.73,
-        "value": 2473,
+        "price": 24.84,
+        "value": 2484,
         "cost": 1516,
-        "gain": 956,
-        "gainPct": 63.1,
+        "gain": 968,
+        "gainPct": 63.8,
         "yieldPct": 0
       },
       {
@@ -541,11 +541,23 @@
         "ticker": "CSN.L",
         "brokers": "Degiro",
         "shares": 600,
-        "price": 4.11,
-        "value": 2467,
+        "price": 4.12,
+        "value": 2474,
         "cost": 1909,
-        "gain": 558,
-        "gainPct": 29.2,
+        "gain": 566,
+        "gainPct": 29.7,
+        "yieldPct": 0
+      },
+      {
+        "stock": "ASML",
+        "ticker": "ASML.AS",
+        "brokers": "XTB, Lightyear",
+        "shares": 2,
+        "price": 1231,
+        "value": 2462,
+        "cost": 2925,
+        "gain": -463,
+        "gainPct": -15.8,
         "yieldPct": 0
       },
       {
@@ -554,22 +566,10 @@
         "brokers": "Degiro",
         "shares": 600,
         "price": 4.06,
-        "value": 2438,
+        "value": 2439,
         "cost": 2077,
-        "gain": 361,
+        "gain": 362,
         "gainPct": 17.4,
-        "yieldPct": 0
-      },
-      {
-        "stock": "ASML",
-        "ticker": "ASML.AS",
-        "brokers": "XTB, Lightyear",
-        "shares": 2,
-        "price": 1216.6,
-        "value": 2433,
-        "cost": 2925,
-        "gain": -492,
-        "gainPct": -16.8,
         "yieldPct": 0
       },
       {
@@ -577,11 +577,11 @@
         "ticker": "ACS.MC",
         "brokers": "Broker ING",
         "shares": 28,
-        "price": 85.05,
-        "value": 2381,
+        "price": 84.95,
+        "value": 2379,
         "cost": 529,
-        "gain": 1852,
-        "gainPct": 350.2,
+        "gain": 1850,
+        "gainPct": 349.7,
         "yieldPct": 0
       },
       {
@@ -590,10 +590,10 @@
         "brokers": "Degiro",
         "shares": 600,
         "price": 3.92,
-        "value": 2352,
+        "value": 2353,
         "cost": 1417,
-        "gain": 935,
-        "gainPct": 66,
+        "gain": 936,
+        "gainPct": 66.1,
         "yieldPct": 0
       },
       {
@@ -601,23 +601,11 @@
         "ticker": "DGE.L",
         "brokers": "Degiro",
         "shares": 86,
-        "price": 24.34,
-        "value": 2094,
+        "price": 24.37,
+        "value": 2096,
         "cost": 2406,
-        "gain": -313,
-        "gainPct": -13,
-        "yieldPct": 0
-      },
-      {
-        "stock": "Imperial Brands",
-        "ticker": "IMB.L",
-        "brokers": "Degiro",
-        "shares": 46,
-        "price": 43.25,
-        "value": 1989,
-        "cost": 1294,
-        "gain": 696,
-        "gainPct": 53.8,
+        "gain": -310,
+        "gainPct": -12.9,
         "yieldPct": 0
       },
       {
@@ -625,11 +613,23 @@
         "ticker": "BKT.MC",
         "brokers": "Broker ING",
         "shares": 150,
-        "price": 13.23,
-        "value": 1985,
+        "price": 13.27,
+        "value": 1991,
         "cost": 979,
-        "gain": 1006,
-        "gainPct": 102.7,
+        "gain": 1012,
+        "gainPct": 103.3,
+        "yieldPct": 0
+      },
+      {
+        "stock": "Imperial Brands",
+        "ticker": "IMB.L",
+        "brokers": "Degiro",
+        "shares": 46,
+        "price": 43.08,
+        "value": 1982,
+        "cost": 1294,
+        "gain": 688,
+        "gainPct": 53.2,
         "yieldPct": 0
       },
       {
@@ -637,11 +637,11 @@
         "ticker": "RIO.L",
         "brokers": "Degiro",
         "shares": 24,
-        "price": 74.05,
-        "value": 1777,
+        "price": 73.84,
+        "value": 1772,
         "cost": 1414,
-        "gain": 363,
-        "gainPct": 25.7,
+        "gain": 358,
+        "gainPct": 25.3,
         "yieldPct": 0
       },
       {
@@ -661,11 +661,11 @@
         "ticker": "DOM.MC",
         "brokers": "Broker ING",
         "shares": 500,
-        "price": 2.7,
-        "value": 1350,
+        "price": 2.69,
+        "value": 1345,
         "cost": 1597,
-        "gain": -247,
-        "gainPct": -15.5,
+        "gain": -252,
+        "gainPct": -15.8,
         "yieldPct": 0
       },
       {
@@ -673,11 +673,11 @@
         "ticker": "GAW.L",
         "brokers": "Degiro",
         "shares": 6,
-        "price": 198.73,
-        "value": 1192,
+        "price": 199.87,
+        "value": 1199,
         "cost": 1197,
-        "gain": -4,
-        "gainPct": -0.4,
+        "gain": 2,
+        "gainPct": 0.2,
         "yieldPct": 0
       },
       {
@@ -685,11 +685,11 @@
         "ticker": "EBRO.MC",
         "brokers": "Broker ING",
         "shares": 54,
-        "price": 18.3,
-        "value": 988,
+        "price": 18.26,
+        "value": 986,
         "cost": 983,
-        "gain": 5,
-        "gainPct": 0.5,
+        "gain": 3,
+        "gainPct": 0.3,
         "yieldPct": 0
       }
     ],
