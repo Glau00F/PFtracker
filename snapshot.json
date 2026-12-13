@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-13T12:00:04.126Z",
+  "exportedAt": "2026-12-13T18:00:03.747Z",
   "finance": {
     "asOf": {
       "year": 2026,
@@ -14,8 +14,8 @@
       "emergencyFund": {
         "liquid": 22080,
         "covered": 4.9,
-        "target": 11,
-        "targetAmount": 49932,
+        "target": 9,
+        "targetAmount": 40853,
         "ok": false
       }
     },
