@@ -1,21 +1,21 @@
 {
-  "exportedAt": "2026-12-25T09:00:04.170Z",
+  "exportedAt": "2026-12-25T12:00:03.493Z",
   "finance": {
     "asOf": {
       "year": 2026,
       "month": 12
     },
     "summary": {
-      "assets": 812088,
+      "assets": 813511,
       "liabilities": 0,
-      "netWorth": 812088,
-      "exclApt": 359088,
+      "netWorth": 813511,
+      "exclApt": 360511,
       "debtRatio": 0,
       "emergencyFund": {
         "liquid": 21612,
         "covered": 4.7,
         "target": 9,
-        "targetAmount": 41014,
+        "targetAmount": 41037,
         "ok": false
       }
     },
@@ -30,13 +30,13 @@
         "key": "investments",
         "label": "Investments",
         "section": "Assets",
-        "value": 150315
+        "value": 150343
       },
       {
         "key": "lockedsavings",
         "label": "Locked savings",
         "section": "Assets",
-        "value": 179568
+        "value": 180963
       },
       {
         "key": "liquidsavings",
@@ -91,8 +91,8 @@
       {
         "year": 2026,
         "month": 12,
-        "netWorth": 812088,
-        "exclApt": 359088
+        "netWorth": 813511,
+        "exclApt": 360511
       }
     ],
     "projections": [
@@ -130,80 +130,80 @@
         "year": 2026,
         "month": 12,
         "projected": false,
-        "netWorth": 812088,
-        "exclApt": 359088
+        "netWorth": 813511,
+        "exclApt": 360511
       },
       {
         "year": 2026,
         "projected": true,
-        "netWorth": 812088,
-        "exclApt": 359088
+        "netWorth": 813511,
+        "exclApt": 360511
       },
       {
         "year": 2027,
         "projected": true,
-        "netWorth": 897054,
-        "exclApt": 391959
+        "netWorth": 898646,
+        "exclApt": 393551
       },
       {
         "year": 2028,
         "projected": true,
-        "netWorth": 991355,
-        "exclApt": 428174
+        "netWorth": 993137,
+        "exclApt": 429956
       },
       {
         "year": 2029,
         "projected": true,
-        "netWorth": 1096043,
-        "exclApt": 468096
+        "netWorth": 1098037,
+        "exclApt": 470091
       },
       {
         "year": 2030,
         "projected": true,
-        "netWorth": 1212290,
-        "exclApt": 512130
+        "netWorth": 1214522,
+        "exclApt": 514361
       },
       {
         "year": 2031,
         "projected": true,
-        "netWorth": 1341402,
-        "exclApt": 560723
+        "netWorth": 1343899,
+        "exclApt": 563220
       },
       {
         "year": 2032,
         "projected": true,
-        "netWorth": 1484832,
-        "exclApt": 614375
+        "netWorth": 1487627,
+        "exclApt": 617170
       },
       {
         "year": 2033,
         "projected": true,
-        "netWorth": 1644203,
-        "exclApt": 673643
+        "netWorth": 1647332,
+        "exclApt": 676772
       },
       {
         "year": 2034,
         "projected": true,
-        "netWorth": 1821321,
-        "exclApt": 739147
+        "netWorth": 1824823,
+        "exclApt": 742649
       },
       {
         "year": 2035,
         "projected": true,
-        "netWorth": 2018202,
-        "exclApt": 811578
+        "netWorth": 2022122,
+        "exclApt": 815498
       },
       {
         "year": 2036,
         "projected": true,
-        "netWorth": 2237090,
-        "exclApt": 891704
+        "netWorth": 2241478,
+        "exclApt": 896092
       },
       {
         "year": 2037,
         "projected": true,
-        "netWorth": 2480490,
-        "exclApt": 980385
+        "netWorth": 2485401,
+        "exclApt": 985296
       }
     ],
     "projAssumptions": {
@@ -218,9 +218,9 @@
   },
   "portfolio": {
     "summary": {
-      "totalValue": 148326,
+      "totalValue": 148346,
       "totalCost": 106247,
-      "totalGain": 42079,
+      "totalGain": 42099,
       "totalGainPct": 39.6
     },
     "positions": [
@@ -314,10 +314,10 @@
         "brokers": "Degiro",
         "shares": 500,
         "price": 9.19,
-        "value": 4594,
+        "value": 4597,
         "cost": 2440,
-        "gain": 2154,
-        "gainPct": 88.3,
+        "gain": 2157,
+        "gainPct": 88.4,
         "yieldPct": 0
       },
       {
@@ -374,10 +374,10 @@
         "brokers": "Degiro",
         "shares": 3000,
         "price": 1.14,
-        "value": 3405,
+        "value": 3407,
         "cost": 1491,
-        "gain": 1914,
-        "gainPct": 128.4,
+        "gain": 1917,
+        "gainPct": 128.6,
         "yieldPct": 0
       },
       {
@@ -433,11 +433,11 @@
         "ticker": "GSK.L",
         "brokers": "Degiro",
         "shares": 124,
-        "price": 23.05,
-        "value": 2858,
+        "price": 23.06,
+        "value": 2860,
         "cost": 2073,
-        "gain": 785,
-        "gainPct": 37.8,
+        "gain": 787,
+        "gainPct": 37.9,
         "yieldPct": 0
       },
       {
@@ -505,11 +505,11 @@
         "ticker": "BA.L",
         "brokers": "Degiro",
         "shares": 100,
-        "price": 25.84,
-        "value": 2584,
+        "price": 25.86,
+        "value": 2586,
         "cost": 1516,
-        "gain": 1068,
-        "gainPct": 70.4,
+        "gain": 1070,
+        "gainPct": 70.6,
         "yieldPct": 0
       },
       {
@@ -517,10 +517,10 @@
         "ticker": "NG.L",
         "brokers": "Degiro",
         "shares": 170,
-        "price": 15.19,
-        "value": 2582,
+        "price": 15.2,
+        "value": 2583,
         "cost": 1937,
-        "gain": 644,
+        "gain": 646,
         "gainPct": 33.3,
         "yieldPct": 0
       },
@@ -566,10 +566,10 @@
         "brokers": "Degiro",
         "shares": 600,
         "price": 4.18,
-        "value": 2509,
+        "value": 2511,
         "cost": 1909,
-        "gain": 601,
-        "gainPct": 31.5,
+        "gain": 602,
+        "gainPct": 31.6,
         "yieldPct": 0
       },
       {
@@ -590,10 +590,10 @@
         "brokers": "Degiro",
         "shares": 600,
         "price": 3.87,
-        "value": 2323,
+        "value": 2324,
         "cost": 1417,
-        "gain": 906,
-        "gainPct": 63.9,
+        "gain": 907,
+        "gainPct": 64.1,
         "yieldPct": 0
       },
       {
@@ -602,10 +602,10 @@
         "brokers": "Degiro",
         "shares": 600,
         "price": 3.68,
-        "value": 2208,
+        "value": 2209,
         "cost": 2077,
-        "gain": 131,
-        "gainPct": 6.3,
+        "gain": 132,
+        "gainPct": 6.4,
         "yieldPct": 0
       },
       {
@@ -613,11 +613,11 @@
         "ticker": "IMB.L",
         "brokers": "Degiro",
         "shares": 46,
-        "price": 45.82,
-        "value": 2108,
+        "price": 45.85,
+        "value": 2109,
         "cost": 1294,
-        "gain": 814,
-        "gainPct": 62.9,
+        "gain": 816,
+        "gainPct": 63,
         "yieldPct": 0
       },
       {
@@ -637,11 +637,11 @@
         "ticker": "DGE.L",
         "brokers": "Degiro",
         "shares": 86,
-        "price": 22.92,
-        "value": 1971,
+        "price": 22.93,
+        "value": 1972,
         "cost": 2406,
-        "gain": -435,
-        "gainPct": -18.1,
+        "gain": -434,
+        "gainPct": -18,
         "yieldPct": 0
       },
       {
@@ -649,11 +649,11 @@
         "ticker": "RIO.L",
         "brokers": "Degiro",
         "shares": 24,
-        "price": 72.55,
-        "value": 1741,
+        "price": 72.6,
+        "value": 1742,
         "cost": 1414,
-        "gain": 327,
-        "gainPct": 23.1,
+        "gain": 328,
+        "gainPct": 23.2,
         "yieldPct": 0
       },
       {
@@ -673,10 +673,10 @@
         "ticker": "GAW.L",
         "brokers": "Degiro",
         "shares": 6,
-        "price": 177.31,
-        "value": 1064,
+        "price": 177.43,
+        "value": 1065,
         "cost": 1197,
-        "gain": -133,
+        "gain": -132,
         "gainPct": -11.1,
         "yieldPct": 0
       },
