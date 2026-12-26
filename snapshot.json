@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-25T12:00:03.493Z",
+  "exportedAt": "2026-12-26T18:00:03.273Z",
   "finance": {
     "asOf": {
       "year": 2026,
@@ -15,7 +15,7 @@
         "liquid": 21612,
         "covered": 4.7,
         "target": 9,
-        "targetAmount": 41037,
+        "targetAmount": 41151,
         "ok": false
       }
     },
@@ -218,10 +218,10 @@
   },
   "portfolio": {
     "summary": {
-      "totalValue": 148346,
+      "totalValue": 148391,
       "totalCost": 106247,
-      "totalGain": 42099,
-      "totalGainPct": 39.6
+      "totalGain": 42144,
+      "totalGainPct": 39.7
     },
     "positions": [
       {
@@ -253,11 +253,11 @@
         "ticker": "EPR",
         "brokers": "Degiro",
         "shares": 130,
-        "price": 56.72,
-        "value": 7374,
+        "price": 56.78,
+        "value": 7381,
         "cost": 6160,
-        "gain": 1213,
-        "gainPct": 19.7,
+        "gain": 1221,
+        "gainPct": 19.8,
         "yieldPct": 0
       },
       {
@@ -277,11 +277,11 @@
         "ticker": "MCD",
         "brokers": "Degiro",
         "shares": 20,
-        "price": 267.86,
-        "value": 5357,
+        "price": 268.14,
+        "value": 5363,
         "cost": 5400,
-        "gain": -43,
-        "gainPct": -0.8,
+        "gain": -37,
+        "gainPct": -0.7,
         "yieldPct": 0
       },
       {
@@ -289,11 +289,11 @@
         "ticker": "JNJ",
         "brokers": "Degiro",
         "shares": 20,
-        "price": 240.54,
-        "value": 4811,
+        "price": 240.8,
+        "value": 4816,
         "cost": 2944,
-        "gain": 1867,
-        "gainPct": 63.4,
+        "gain": 1872,
+        "gainPct": 63.6,
         "yieldPct": 0
       },
       {
@@ -301,11 +301,11 @@
         "ticker": "KEY",
         "brokers": "Degiro",
         "shares": 280,
-        "price": 16.96,
-        "value": 4748,
+        "price": 16.97,
+        "value": 4753,
         "cost": 3434,
-        "gain": 1314,
-        "gainPct": 38.3,
+        "gain": 1319,
+        "gainPct": 38.4,
         "yieldPct": 0
       },
       {
@@ -337,11 +337,11 @@
         "ticker": "C",
         "brokers": "Degiro",
         "shares": 40,
-        "price": 104.72,
-        "value": 4189,
+        "price": 104.84,
+        "value": 4193,
         "cost": 2007,
-        "gain": 2182,
-        "gainPct": 108.7,
+        "gain": 2186,
+        "gainPct": 108.9,
         "yieldPct": 0
       },
       {
@@ -361,11 +361,11 @@
         "ticker": "O",
         "brokers": "XTB",
         "shares": 63,
-        "price": 55.93,
-        "value": 3523,
+        "price": 55.99,
+        "value": 3527,
         "cost": 3222,
-        "gain": 302,
-        "gainPct": 9.4,
+        "gain": 305,
+        "gainPct": 9.5,
         "yieldPct": 0
       },
       {
@@ -385,11 +385,11 @@
         "ticker": "MAIN",
         "brokers": "XTB",
         "shares": 59,
-        "price": 55.58,
-        "value": 3279,
+        "price": 55.64,
+        "value": 3283,
         "cost": 2988,
-        "gain": 291,
-        "gainPct": 9.8,
+        "gain": 295,
+        "gainPct": 9.9,
         "yieldPct": 0
       },
       {
@@ -397,11 +397,11 @@
         "ticker": "HSY",
         "brokers": "Degiro",
         "shares": 19,
-        "price": 163.07,
-        "value": 3098,
+        "price": 163.24,
+        "value": 3102,
         "cost": 3324,
-        "gain": -225,
-        "gainPct": -6.8,
+        "gain": -222,
+        "gainPct": -6.7,
         "yieldPct": 0
       },
       {
@@ -421,11 +421,11 @@
         "ticker": "XOM",
         "brokers": "Degiro",
         "shares": 20,
-        "price": 149.46,
-        "value": 2989,
+        "price": 149.62,
+        "value": 2992,
         "cost": 895,
-        "gain": 2094,
-        "gainPct": 233.8,
+        "gain": 2097,
+        "gainPct": 234.2,
         "yieldPct": 0
       },
       {
@@ -481,11 +481,11 @@
         "ticker": "KO",
         "brokers": "Degiro",
         "shares": 30,
-        "price": 87.79,
-        "value": 2634,
+        "price": 87.88,
+        "value": 2636,
         "cost": 1633,
-        "gain": 1000,
-        "gainPct": 61.2,
+        "gain": 1003,
+        "gainPct": 61.4,
         "yieldPct": 0
       },
       {
